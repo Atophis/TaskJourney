@@ -34,7 +34,7 @@ By the end of the semester, we will create a Task Journey: a calendar website th
 
 - RQ-13: The system shall allow tasks and events to be edited and deleted. 
 
-- RQ-14: ~~The system shall have adequate documentation of use and functionality.~~ The system shall have separate and in application documentation available to users. 
+- RQ-14: The system shall have separate and in application documentation available to users. 
 
 - RQ-15: The system shall run as a web application, accessible through the internet. 
 
