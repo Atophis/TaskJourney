@@ -126,15 +126,13 @@ SRID: RQ-01
 
    - Rationale: Users must be able to recognize their assignments when viewing their calendars through the information provided by imported events. 
 
-   - Test Method: Upload a Brightspace calendar file containing multiple events. Verify that each event appears in the user's calendar with the correct title, due 
+   - Test Method: Upload a Brightspace calendar file containing multiple events. Verify that each event appears in the user's calendar with the correct title, due date, and description. Compare the displayed information against the original calendar file. 
 
-date, and description. Compare the displayed information against the original calendar file. 
-
-- Supporting Context: Brightspace allows users to download an “.ics” file, which is a text file that stores information necessary for calendar events. 
-
-- Trace: RQ-201: Calendar Data Parsing 
-
-- Priority: Must Have 
+   - Supporting Context: Brightspace allows users to download an “.ics” file, which is a text file that stores information necessary for calendar events. 
+   
+   - Trace: RQ-201: Calendar Data Parsing 
+   
+   - Priority: Must Have 
 
 SRID: RQ-01, RQ-07 (cont.) 
 
@@ -164,13 +162,13 @@ SRID: RQ-01, RQ-07
 
    - Rationale: The calendar must show the events for the correct time and date with the correct text or description to the user by retrieving event data from the DynamoDB table. The calendar display must respond to changes in the database. 
 
-- Test Method: Create several tasks with different titles and due dates, then verify that each appears on the calendar with the correct information. Modify and delete selected tasks, and verify that the calendar reflects each change. 
-
-- Supporting Context: Assumes DynamoDB responds back after data is inputted or removed. Assumes the user is online, and there are no errors on the database’s end. 
-
-- Trace: RQ-301: Calendar Event Sync 
-
-- Priority: Must Have 
+   - Test Method: Create several tasks with different titles and due dates, then verify that each appears on the calendar with the correct information. Modify and delete selected tasks, and verify that the calendar reflects each change. 
+   
+   - Supporting Context: Assumes DynamoDB responds back after data is inputted or removed. Assumes the user is online, and there are no errors on the database’s end. 
+   
+   - Trace: RQ-301: Calendar Event Sync 
+   
+   - Priority: Must Have 
 
 SRID: RQ-02, RQ-05 
 
@@ -200,31 +198,31 @@ SRID: RQ-02, RQ-03
 
    - Rationale: To motivate a user to succeed, an in-application reward system needs to exist. Having a currency and different prices attached to different customizations will provide additional motivation to gain the points needed to buy each customization they want. 
 
-- Test Method: Use an account with enough Task Tokens to purchase an available customization item. Verify that the item's cost is deducted from the user's balance and that the purchased item can be applied. 
-
-- Supporting Context: Assumes the application provides available customization items with defined Task Token prices. 
-
-- Trace: RQ-501: Token Spending Verification 
-
-- Priority: Must have 
+   - Test Method: Use an account with enough Task Tokens to purchase an available customization item. Verify that the item's cost is deducted from the user's balance and that the purchased item can be applied. 
+   
+   - Supporting Context: Assumes the application provides available customization items with defined Task Token prices. 
+   
+   - Trace: RQ-501: Token Spending Verification 
+   
+   - Priority: Must have 
 
 SRID: RQ-04 
 
 - ID: FR-09 
-
-- Title: Notification System 
-
-- Statement: The system shall remind the user through OS notifications and emails of any events or tasks that are approaching. 
-
-- Rationale: Since the function of the application is to keep users on track for their due dates, notifications that remind the user how much time they have remained and what rewards they stand to gain by completing the task. This is imperative to motivating users so that they can succeed. 
-
-- Test Method: Create tasks with upcoming due dates for multiple test accounts. Verify that notifications are sent to the correct account, identify the corresponding task, and are delivered through each notification method supported by the application. 
-
-- Supporting Context: Assumes users have enabled the notification methods being tested and have provided any information required for delivery, such as a valid email address. 
-
-- Trace: RQ-601: Notifications going to the correct user. 
-
-- Priority: Must Have 
+   
+   - Title: Notification System 
+   
+   - Statement: The system shall remind the user through OS notifications and emails of any events or tasks that are approaching. 
+   
+   - Rationale: Since the function of the application is to keep users on track for their due dates, notifications that remind the user how much time they have remained and what rewards they stand to gain by completing the task. This is imperative to motivating users so that they can succeed. 
+   
+   - Test Method: Create tasks with upcoming due dates for multiple test accounts. Verify that notifications are sent to the correct account, identify the corresponding task, and are delivered through each notification method supported by the application. 
+   
+   - Supporting Context: Assumes users have enabled the notification methods being tested and have provided any information required for delivery, such as a valid email address. 
+   
+   - Trace: RQ-601: Notifications going to the correct user. 
+   
+   - Priority: Must Have 
 
 SRID: RQ-04 (cont.) 
 
@@ -238,11 +236,11 @@ SRID: RQ-04 (cont.)
 
    - Test Method: Configure reminders for selected tasks to be sent at different intervals before their due dates. Verify that each reminder is delivered at the configured time. Change the reminder settings for another task and verify that the updated settings are followed. 
 
-- Supporting Context: Assumes tasks have due dates and users have enabled notifications. Reminder intervals must be supported by the application's notification system. 
-
-- Trace: RQ-602: Notifications going at user chosen times. 
-
-- Priority: Must Have 
+   - Supporting Context: Assumes tasks have due dates and users have enabled notifications. Reminder intervals must be supported by the application's notification system. 
+   
+   - Trace: RQ-602: Notifications going at user chosen times. 
+   
+   - Priority: Must Have 
 
 SRID: RQ-01, RQ-07 
 
@@ -322,17 +320,17 @@ SRID: RQ-06, RQ-12
 
    - Title: Display Information for Each Element 
 
-- Statement: When the user’s mouse hovers on an element such as a button, statistic, or layout, display text at the bottom of the screen with a brief description of the element’s function. The user can enable this mode by toggling an information button. 
-
-- Rationale: Users may want information on the function of the calendar even outside tutorial mode. 
-
-- Test Method: Toggle on information mode and hover the mouse over various elements like the token display, calendar view, to-do list view to see if the text shows up. 
-
-- Supporting Context: Assuming we will write descriptions for each functional element in the calendar. 
-
-- Trace: RQ-1201: Information Display 
-
-- Priority: Low Medium 
+   - Statement: When the user’s mouse hovers on an element such as a button, statistic, or layout, display text at the bottom of the screen with a brief description of the element’s function. The user can enable this mode by toggling an information button. 
+   
+   - Rationale: Users may want information on the function of the calendar even outside tutorial mode. 
+   
+   - Test Method: Toggle on information mode and hover the mouse over various elements like the token display, calendar view, to-do list view to see if the text shows up. 
+   
+   - Supporting Context: Assuming we will write descriptions for each functional element in the calendar. 
+   
+   - Trace: RQ-1201: Information Display 
+   
+   - Priority: Low Medium 
 
 SRID: RQ-01, RQ-13 
 
@@ -357,12 +355,12 @@ SRID: RQ-01, RQ-02, RQ-13 (cont.)
    - Title: Task Deletion and Difficulty Assignment 
 
    - Statement: The system shall allow users to delete an active task from the calendar and update the task's difficulty rating prior to completion, when a task is deleted rather than marked complete, the system shall remove the item from the calendar event table without awarding Task Tokens. 
-
-- Rationale: Users must be able to remove events (RQ-13) without triggering the reward logic of FR-07 and must be able to assign a difficulty level to imported .ics tasks (RQ-02) that lack a native difficulty field. 
-
-- Trace: RQ-1302: Task Deletion 
-
-- Priority: Must Have 
+   
+   - Rationale: Users must be able to remove events (RQ-13) without triggering the reward logic of FR-07 and must be able to assign a difficulty level to imported .ics tasks (RQ-02) that lack a native difficulty field. 
+   
+   - Trace: RQ-1302: Task Deletion 
+   
+   - Priority: Must Have 
 
 SRID: RQ-03, RQ-10 
 
@@ -428,11 +426,11 @@ SRID: RQ-03
 
    - Test Method: Change each supported accessibility setting and verify that the application reflects the selected preference. Verify that settings remain applied when navigating between application pages and after logging out and back in, if preferences are saved to the account. 
 
-- Supporting Context: Assumes the application provides the accessibility settings listed in this requirement. 
-
-- Trace: RQ-0301: Accessibility Customization 
-
-- Priority: Must Have 
+   - Supporting Context: Assumes the application provides the accessibility settings listed in this requirement. 
+   
+   - Trace: RQ-0301: Accessibility Customization 
+   
+   - Priority: Must Have 
 
 SRID: RQ-06 
 
@@ -504,9 +502,9 @@ SRID: RQ-01, RQ-06
 
    - Supporting Context: Assume users are importing from external calendar sources in the .ics form. 
 
-- Trace: RQ-203: Calendar Importability 
-
-- Priority: Must have 
+   - Trace: RQ-203: Calendar Importability 
+   
+   - Priority: Must have 
 
 SRID: RQ-05, RQ-07 
 
