@@ -486,7 +486,7 @@ SRID: RQ-18
 
    - Priority: Must Have 
 
-# **_Non-functional:_** 
+# **Non-functional:** 
 
 SRID: RQ-01, RQ-06 
 
