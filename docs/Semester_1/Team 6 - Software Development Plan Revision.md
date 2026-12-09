@@ -116,7 +116,7 @@ SRID: RQ-01, RQ-07
 
    - Priority: Must Have 
 
-# SRID: RQ-01 
+SRID: RQ-01 
 
 - ID: FR-05 
 
@@ -136,7 +136,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-01, RQ-07 (cont.) 
+SRID: RQ-01, RQ-07 (cont.) 
 
 - ID: FR-06 
 
@@ -154,7 +154,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Medium High 
 
-# SRID: RQ-01, RQ-07 
+SRID: RQ-01, RQ-07 
 
 - ID: FR-04 
 
@@ -172,7 +172,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-02, RQ-05 
+SRID: RQ-02, RQ-05 
 
 - ID: FR-07 
 
@@ -190,7 +190,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-02, RQ-03 
+SRID: RQ-02, RQ-03 
 
 - ID: FR-08 
 
@@ -208,9 +208,9 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must have 
 
-# SRID: RQ-04 
+SRID: RQ-04 
 
-# • ID: FR-09 
+- ID: FR-09 
 
 - Title: Notification System 
 
@@ -226,7 +226,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-04 (cont.) 
+SRID: RQ-04 (cont.) 
 
 - ID: FR-10 
 
@@ -244,7 +244,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-01, RQ-07 
+SRID: RQ-01, RQ-07 
 
 - ID: FR-03 
 
@@ -262,7 +262,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Medium 
 
-# SRID: RQ-05, RQ-08, RQ-09 
+SRID: RQ-05, RQ-08, RQ-09 
 
 - ID: FR-13 
 
@@ -280,7 +280,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-03, RQ-10 
+SRID: RQ-03, RQ-10 
 
 - ID: FR-15 
 
@@ -298,7 +298,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-11 
+SRID: RQ-11 
 
 - ID: FR-12 
 
@@ -316,7 +316,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Low Medium 
 
-# SRID: RQ-06, RQ-12 
+SRID: RQ-06, RQ-12 
 
 - ID: FR-11 
 
@@ -334,7 +334,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Low Medium 
 
-# SRID: RQ-01, RQ-13 
+SRID: RQ-01, RQ-13 
 
 - ID: FR-12 
 
@@ -350,7 +350,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-01, RQ-02, RQ-13 (cont.) 
+SRID: RQ-01, RQ-02, RQ-13 (cont.) 
 
 - ID: FR-14 
 
@@ -364,7 +364,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-03, RQ-10 
+SRID: RQ-03, RQ-10 
 
 - ID: FR-22 
 
@@ -382,7 +382,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Could Have 
 
-# SRID: RQ-02, RQ-05 
+SRID: RQ-02, RQ-05 
 
 - ID: FR-15 
 
@@ -398,7 +398,7 @@ date, and description. Compare the displayed information against the original ca
 
    - `o` Priority: Medium 
 
-# SRID: RQ-05, RQ-08, RQ-09, RQ-16 
+SRID: RQ-05, RQ-08, RQ-09, RQ-16 
 
 - ID: FR-16 
 
@@ -416,7 +416,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Medium High 
 
-# SRID: RQ-03 
+SRID: RQ-03 
 
 - ID: FR-17 
 
@@ -434,7 +434,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must Have 
 
-# SRID: RQ-06 
+SRID: RQ-06 
 
 - ID: FR-18 
 
@@ -452,7 +452,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-17 
+SRID: RQ-17 
 
 - ID: FR-19 
 
@@ -470,7 +470,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-18 
+SRID: RQ-18 
 
 - ID: FR-20 
 
@@ -490,7 +490,7 @@ date, and description. Compare the displayed information against the original ca
 
 # **_Non-functional:_** 
 
-# SRID: RQ-01, RQ-06 
+SRID: RQ-01, RQ-06 
 
 - ID: NFR-04 
 
@@ -508,7 +508,7 @@ date, and description. Compare the displayed information against the original ca
 
 - Priority: Must have 
 
-# SRID: RQ-05, RQ-07 
+SRID: RQ-05, RQ-07 
 
 - ID: NFR-03 
 
@@ -526,7 +526,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-05, RQ-08, RQ-09 
+SRID: RQ-05, RQ-08, RQ-09 
 
 - ID: NFR-02 
 
@@ -544,7 +544,7 @@ date, and description. Compare the displayed information against the original ca
 
    - Priority: Must Have 
 
-# SRID: RQ-06, RQ-14 
+SRID: RQ-06, RQ-14 
 
 - ID: NFR-05 
 
